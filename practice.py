@@ -1,0 +1,1 @@
+print("scho".upper())
